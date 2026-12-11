@@ -1,3 +1,20 @@
 # DSA / CP Solutions
 
-Solutions will appear here as you solve problems.
+Every accepted solution is pushed here automatically by the CP Sync browser extension.
+
+| Platform | Solved |
+|---|--:|
+| [LeetCode](Platforms/LeetCode) | 1 |
+| **Total** | **1** |
+
+## Layout
+
+- [`Solutions/`](Solutions) — the code for every solved problem, with the problem name and link at the top
+- [`Platforms/`](Platforms) — each platform's problems, sorted **By Rating** and **By Topic**
+- [`All Problems/`](All%20Problems) — every problem, sorted **By Platform** and **By Topic**
+
+## Recently solved
+
+| # | Problem | Platform | Difficulty | Topics | Solution | Solved |
+|--:|---|---|---|---|---|---|
+| 1 | [28 - Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | LeetCode | Easy | Boyer–Moore String-Search Algorithm, Knuth–Morris–Pratt Algorithm, String, String Matching, Two Pointers, Z Algorithm | [py](Solutions/LeetCode/0028%20-%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String.py) | 2026-12-11 |
