@@ -24,12 +24,36 @@
       "firstSolved": "2026-12-11",
       "lastSolved": "2026-12-11",
       "lastSolvedAt": "2026-12-11T16:13:29.762Z"
+    },
+    "leetcode:13": {
+      "platform": "leetcode",
+      "id": "13",
+      "name": "Roman to Integer",
+      "url": "https://leetcode.com/problems/roman-to-integer/",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Math",
+        "String"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0013 - Roman to Integer.py"
+      },
+      "notes": "Notes/LeetCode/0013 - Roman to Integer.md",
+      "codeHash": {
+        "py": "318f6925"
+      },
+      "firstSolved": "2026-12-11",
+      "lastSolved": "2026-12-11",
+      "lastSolvedAt": "2026-12-11T16:24:10.207Z"
     }
   },
   "generatedFiles": [
     "All Problems/By Platform/LeetCode.md",
     "All Problems/By Topic/Boyer–Moore String-Search Algorithm.md",
+    "All Problems/By Topic/Hash Table.md",
     "All Problems/By Topic/Knuth–Morris–Pratt Algorithm.md",
+    "All Problems/By Topic/Math.md",
     "All Problems/By Topic/String Matching.md",
     "All Problems/By Topic/String.md",
     "All Problems/By Topic/Two Pointers.md",
@@ -37,7 +61,9 @@
     "All Problems/README.md",
     "Platforms/LeetCode/By Rating/Easy.md",
     "Platforms/LeetCode/By Topic/Boyer–Moore String-Search Algorithm.md",
+    "Platforms/LeetCode/By Topic/Hash Table.md",
     "Platforms/LeetCode/By Topic/Knuth–Morris–Pratt Algorithm.md",
+    "Platforms/LeetCode/By Topic/Math.md",
     "Platforms/LeetCode/By Topic/String Matching.md",
     "Platforms/LeetCode/By Topic/String.md",
     "Platforms/LeetCode/By Topic/Two Pointers.md",
