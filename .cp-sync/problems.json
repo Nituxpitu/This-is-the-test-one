@@ -46,26 +46,52 @@
       "firstSolved": "2026-12-11",
       "lastSolved": "2026-12-11",
       "lastSolvedAt": "2026-12-11T16:24:10.207Z"
+    },
+    "leetcode:14": {
+      "platform": "leetcode",
+      "id": "14",
+      "name": "Longest Common Prefix",
+      "url": "https://leetcode.com/problems/longest-common-prefix/",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0014 - Longest Common Prefix.py"
+      },
+      "notes": "Notes/LeetCode/0014 - Longest Common Prefix.md",
+      "codeHash": {
+        "py": "7df24155"
+      },
+      "firstSolved": "2026-12-11",
+      "lastSolved": "2026-12-11",
+      "lastSolvedAt": "2026-12-11T16:27:08.810Z"
     }
   },
   "generatedFiles": [
     "All Problems/By Platform/LeetCode.md",
+    "All Problems/By Topic/Array.md",
     "All Problems/By Topic/Boyer–Moore String-Search Algorithm.md",
     "All Problems/By Topic/Hash Table.md",
     "All Problems/By Topic/Knuth–Morris–Pratt Algorithm.md",
     "All Problems/By Topic/Math.md",
     "All Problems/By Topic/String Matching.md",
     "All Problems/By Topic/String.md",
+    "All Problems/By Topic/Trie.md",
     "All Problems/By Topic/Two Pointers.md",
     "All Problems/By Topic/Z Algorithm.md",
     "All Problems/README.md",
     "Platforms/LeetCode/By Rating/Easy.md",
+    "Platforms/LeetCode/By Topic/Array.md",
     "Platforms/LeetCode/By Topic/Boyer–Moore String-Search Algorithm.md",
     "Platforms/LeetCode/By Topic/Hash Table.md",
     "Platforms/LeetCode/By Topic/Knuth–Morris–Pratt Algorithm.md",
     "Platforms/LeetCode/By Topic/Math.md",
     "Platforms/LeetCode/By Topic/String Matching.md",
     "Platforms/LeetCode/By Topic/String.md",
+    "Platforms/LeetCode/By Topic/Trie.md",
     "Platforms/LeetCode/By Topic/Two Pointers.md",
     "Platforms/LeetCode/By Topic/Z Algorithm.md",
     "Platforms/LeetCode/README.md",
