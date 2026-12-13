@@ -1,7 +1,14 @@
 # LeetCode — Math
 
-1 problem
+8 problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|
-| 1 | [13 - Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [py](../../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py) · [notes](../../../Notes/LeetCode/0013%20-%20Roman%20to%20Integer.md) | 2026-12-11 |
+| 1 | [9 - Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [py](../../../Solutions/LeetCode/0009%20-%20Palindrome%20Number.py) | 2025-09-07 |
+| 2 | [13 - Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [py](../../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py) · [notes](../../../Notes/LeetCode/0013%20-%20Roman%20to%20Integer.md) | 2026-12-11 |
+| 3 | [66 - Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math | [py](../../../Solutions/LeetCode/0066%20-%20Plus%20One.py) | 2025-11-10 |
+| 4 | [268 - Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Binary Search, Bit Manipulation, Hash Table, Math, Sorting | [py](../../../Solutions/LeetCode/0268%20-%20Missing%20Number.py) | 2025-09-20 |
+| 5 | [509 - Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Dynamic Programming, Math, Memoization, Recursion | [py](../../../Solutions/LeetCode/0509%20-%20Fibonacci%20Number.py) | 2025-11-28 |
+| 6 | [1317 - Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy | Math | [py](../../../Solutions/LeetCode/1317%20-%20Convert%20Integer%20to%20the%20Sum%20of%20Two%20No-Zero%20Integers.py) | 2025-09-08 |
+| 7 | [7 - Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math | [py](../../../Solutions/LeetCode/0007%20-%20Reverse%20Integer.py) | 2025-09-10 |
+| 8 | [371 - Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | Medium | Bit Manipulation, Math | [py](../../../Solutions/LeetCode/0371%20-%20Sum%20of%20Two%20Integers.py) | 2025-11-13 |

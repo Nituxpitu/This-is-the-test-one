@@ -68,31 +68,572 @@
       "firstSolved": "2026-12-11",
       "lastSolved": "2026-12-11",
       "lastSolvedAt": "2026-12-11T16:27:08.810Z"
+    },
+    "leetcode:1": {
+      "platform": "leetcode",
+      "id": "1",
+      "name": "Two Sum",
+      "url": "https://leetcode.com/problems/two-sum/",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0001 - Two Sum.py"
+      },
+      "codeHash": {
+        "py": "e3826db5"
+      },
+      "firstSolved": "2025-06-20",
+      "lastSolved": "2025-06-20",
+      "lastSolvedAt": "2025-06-20T05:33:22.000Z"
+    },
+    "leetcode:9": {
+      "platform": "leetcode",
+      "id": "9",
+      "name": "Palindrome Number",
+      "url": "https://leetcode.com/problems/palindrome-number/",
+      "difficulty": "Easy",
+      "topics": [
+        "Math"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0009 - Palindrome Number.py"
+      },
+      "codeHash": {
+        "py": "ab8854d4"
+      },
+      "firstSolved": "2025-09-07",
+      "lastSolved": "2025-09-07",
+      "lastSolvedAt": "2025-09-07T10:16:27.000Z"
+    },
+    "leetcode:1317": {
+      "platform": "leetcode",
+      "id": "1317",
+      "name": "Convert Integer to the Sum of Two No-Zero Integers",
+      "url": "https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/",
+      "difficulty": "Easy",
+      "topics": [
+        "Math"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/1317 - Convert Integer to the Sum of Two No-Zero Integers.py"
+      },
+      "codeHash": {
+        "py": "3145ff43"
+      },
+      "firstSolved": "2025-09-08",
+      "lastSolved": "2025-09-08",
+      "lastSolvedAt": "2025-09-08T12:50:33.000Z"
+    },
+    "leetcode:7": {
+      "platform": "leetcode",
+      "id": "7",
+      "name": "Reverse Integer",
+      "url": "https://leetcode.com/problems/reverse-integer/",
+      "difficulty": "Medium",
+      "topics": [
+        "Math"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0007 - Reverse Integer.py"
+      },
+      "codeHash": {
+        "py": "f50d54bf"
+      },
+      "firstSolved": "2025-09-10",
+      "lastSolved": "2025-09-10",
+      "lastSolvedAt": "2025-09-10T14:21:22.000Z"
+    },
+    "leetcode:4": {
+      "platform": "leetcode",
+      "id": "4",
+      "name": "Median of Two Sorted Arrays",
+      "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0004 - Median of Two Sorted Arrays.py"
+      },
+      "codeHash": {
+        "py": "f9c45a0d"
+      },
+      "firstSolved": "2025-09-17",
+      "lastSolved": "2025-09-17",
+      "lastSolvedAt": "2025-09-17T13:50:44.000Z"
+    },
+    "leetcode:15": {
+      "platform": "leetcode",
+      "id": "15",
+      "name": "3Sum",
+      "url": "https://leetcode.com/problems/3sum/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Sorting",
+        "Two Pointers"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0015 - 3Sum.py"
+      },
+      "codeHash": {
+        "py": "bc99251e"
+      },
+      "firstSolved": "2025-09-18",
+      "lastSolved": "2025-09-18",
+      "lastSolvedAt": "2025-09-18T10:05:52.000Z"
+    },
+    "leetcode:268": {
+      "platform": "leetcode",
+      "id": "268",
+      "name": "Missing Number",
+      "url": "https://leetcode.com/problems/missing-number/",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Bit Manipulation",
+        "Hash Table",
+        "Math",
+        "Sorting"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0268 - Missing Number.py"
+      },
+      "codeHash": {
+        "py": "b0a48206"
+      },
+      "firstSolved": "2025-09-20",
+      "lastSolved": "2025-09-20",
+      "lastSolvedAt": "2025-09-20T11:46:01.000Z"
+    },
+    "leetcode:74": {
+      "platform": "leetcode",
+      "id": "74",
+      "name": "Search a 2D Matrix",
+      "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Matrix"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0074 - Search a 2D Matrix.py"
+      },
+      "codeHash": {
+        "py": "2fbbb59c"
+      },
+      "firstSolved": "2025-09-22",
+      "lastSolved": "2025-09-22",
+      "lastSolvedAt": "2025-09-22T09:42:38.000Z"
+    },
+    "leetcode:17": {
+      "platform": "leetcode",
+      "id": "17",
+      "name": "Letter Combinations of a Phone Number",
+      "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+      "difficulty": "Medium",
+      "topics": [
+        "Backtracking",
+        "Hash Table",
+        "String"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0017 - Letter Combinations of a Phone Number.py"
+      },
+      "codeHash": {
+        "py": "f8b8880e"
+      },
+      "firstSolved": "2025-09-22",
+      "lastSolved": "2025-09-22",
+      "lastSolvedAt": "2025-09-22T14:07:56.000Z"
+    },
+    "leetcode:242": {
+      "platform": "leetcode",
+      "id": "242",
+      "name": "Valid Anagram",
+      "url": "https://leetcode.com/problems/valid-anagram/",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Sorting",
+        "String"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0242 - Valid Anagram.py"
+      },
+      "codeHash": {
+        "py": "7ba47781"
+      },
+      "firstSolved": "2025-09-23",
+      "lastSolved": "2025-09-23",
+      "lastSolvedAt": "2025-09-23T10:24:41.000Z"
+    },
+    "leetcode:704": {
+      "platform": "leetcode",
+      "id": "704",
+      "name": "Binary Search",
+      "url": "https://leetcode.com/problems/binary-search/",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0704 - Binary Search.py"
+      },
+      "codeHash": {
+        "py": "8e1d71f4"
+      },
+      "firstSolved": "2025-09-23",
+      "lastSolved": "2025-09-23",
+      "lastSolvedAt": "2025-09-23T10:59:30.000Z"
+    },
+    "leetcode:33": {
+      "platform": "leetcode",
+      "id": "33",
+      "name": "Search in Rotated Sorted Array",
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0033 - Search in Rotated Sorted Array.py"
+      },
+      "codeHash": {
+        "py": "b5bc7462"
+      },
+      "firstSolved": "2025-09-23",
+      "lastSolved": "2025-09-23",
+      "lastSolvedAt": "2025-09-23T11:02:35.000Z"
+    },
+    "leetcode:81": {
+      "platform": "leetcode",
+      "id": "81",
+      "name": "Search in Rotated Sorted Array II",
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0081 - Search in Rotated Sorted Array II.py"
+      },
+      "codeHash": {
+        "py": "064da13a"
+      },
+      "firstSolved": "2025-09-23",
+      "lastSolved": "2025-09-23",
+      "lastSolvedAt": "2025-09-23T11:05:02.000Z"
+    },
+    "leetcode:35": {
+      "platform": "leetcode",
+      "id": "35",
+      "name": "Search Insert Position",
+      "url": "https://leetcode.com/problems/search-insert-position/",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0035 - Search Insert Position.py"
+      },
+      "codeHash": {
+        "py": "ef8fdd0a"
+      },
+      "firstSolved": "2025-09-23",
+      "lastSolved": "2025-09-23",
+      "lastSolvedAt": "2025-09-23T14:48:00.000Z"
+    },
+    "leetcode:66": {
+      "platform": "leetcode",
+      "id": "66",
+      "name": "Plus One",
+      "url": "https://leetcode.com/problems/plus-one/",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0066 - Plus One.py"
+      },
+      "codeHash": {
+        "py": "460b1051"
+      },
+      "firstSolved": "2025-11-10",
+      "lastSolved": "2025-11-10",
+      "lastSolvedAt": "2025-11-10T15:27:54.000Z"
+    },
+    "leetcode:238": {
+      "platform": "leetcode",
+      "id": "238",
+      "name": "Product of Array Except Self",
+      "url": "https://leetcode.com/problems/product-of-array-except-self/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0238 - Product of Array Except Self.py"
+      },
+      "codeHash": {
+        "py": "edd9d11a"
+      },
+      "firstSolved": "2025-11-12",
+      "lastSolved": "2025-11-12",
+      "lastSolvedAt": "2025-11-12T14:26:12.000Z"
+    },
+    "leetcode:20": {
+      "platform": "leetcode",
+      "id": "20",
+      "name": "Valid Parentheses",
+      "url": "https://leetcode.com/problems/valid-parentheses/",
+      "difficulty": "Easy",
+      "topics": [
+        "Bracket Sequences",
+        "Stack",
+        "String"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0020 - Valid Parentheses.py"
+      },
+      "codeHash": {
+        "py": "a3ae9c65"
+      },
+      "firstSolved": "2025-11-13",
+      "lastSolved": "2025-11-13",
+      "lastSolvedAt": "2025-11-13T14:49:39.000Z"
+    },
+    "leetcode:125": {
+      "platform": "leetcode",
+      "id": "125",
+      "name": "Valid Palindrome",
+      "url": "https://leetcode.com/problems/valid-palindrome/",
+      "difficulty": "Easy",
+      "topics": [
+        "String",
+        "Two Pointers"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0125 - Valid Palindrome.py"
+      },
+      "codeHash": {
+        "py": "3c25e918"
+      },
+      "firstSolved": "2025-11-13",
+      "lastSolved": "2025-11-13",
+      "lastSolvedAt": "2025-11-13T15:38:13.000Z"
+    },
+    "leetcode:371": {
+      "platform": "leetcode",
+      "id": "371",
+      "name": "Sum of Two Integers",
+      "url": "https://leetcode.com/problems/sum-of-two-integers/",
+      "difficulty": "Medium",
+      "topics": [
+        "Bit Manipulation",
+        "Math"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0371 - Sum of Two Integers.py"
+      },
+      "codeHash": {
+        "py": "4343a164"
+      },
+      "firstSolved": "2025-11-13",
+      "lastSolved": "2025-11-13",
+      "lastSolvedAt": "2025-11-13T16:32:13.000Z"
+    },
+    "leetcode:167": {
+      "platform": "leetcode",
+      "id": "167",
+      "name": "Two Sum II - Input Array Is Sorted",
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Two Pointers"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0167 - Two Sum II - Input Array Is Sorted.py"
+      },
+      "codeHash": {
+        "py": "22e4c31b"
+      },
+      "firstSolved": "2025-11-13",
+      "lastSolved": "2025-11-13",
+      "lastSolvedAt": "2025-11-13T16:40:26.000Z"
+    },
+    "leetcode:240": {
+      "platform": "leetcode",
+      "id": "240",
+      "name": "Search a 2D Matrix II",
+      "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer",
+        "Matrix"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0240 - Search a 2D Matrix II.py"
+      },
+      "codeHash": {
+        "py": "b5030dbb"
+      },
+      "firstSolved": "2025-11-14",
+      "lastSolved": "2025-11-14",
+      "lastSolvedAt": "2025-11-14T07:29:52.000Z"
+    },
+    "leetcode:153": {
+      "platform": "leetcode",
+      "id": "153",
+      "name": "Find Minimum in Rotated Sorted Array",
+      "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0153 - Find Minimum in Rotated Sorted Array.py"
+      },
+      "codeHash": {
+        "py": "b771d23f"
+      },
+      "firstSolved": "2025-11-17",
+      "lastSolved": "2025-11-17",
+      "lastSolvedAt": "2025-11-17T11:40:13.000Z"
+    },
+    "leetcode:154": {
+      "platform": "leetcode",
+      "id": "154",
+      "name": "Find Minimum in Rotated Sorted Array II",
+      "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0154 - Find Minimum in Rotated Sorted Array II.py"
+      },
+      "codeHash": {
+        "py": "09db19b5"
+      },
+      "firstSolved": "2025-11-17",
+      "lastSolved": "2025-11-17",
+      "lastSolvedAt": "2025-11-17T11:47:05.000Z"
+    },
+    "leetcode:509": {
+      "platform": "leetcode",
+      "id": "509",
+      "name": "Fibonacci Number",
+      "url": "https://leetcode.com/problems/fibonacci-number/",
+      "difficulty": "Easy",
+      "topics": [
+        "Dynamic Programming",
+        "Math",
+        "Memoization",
+        "Recursion"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0509 - Fibonacci Number.py"
+      },
+      "codeHash": {
+        "py": "d5f5a2cb"
+      },
+      "firstSolved": "2025-11-28",
+      "lastSolved": "2025-11-28",
+      "lastSolvedAt": "2025-11-28T13:30:40.000Z"
+    },
+    "leetcode:128": {
+      "platform": "leetcode",
+      "id": "128",
+      "name": "Longest Consecutive Sequence",
+      "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Union-Find"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0128 - Longest Consecutive Sequence.py"
+      },
+      "codeHash": {
+        "py": "ce880c2f"
+      },
+      "firstSolved": "2026-03-20",
+      "lastSolved": "2026-03-20",
+      "lastSolvedAt": "2026-03-20T08:22:28.000Z"
     }
   },
   "generatedFiles": [
     "All Problems/By Platform/LeetCode.md",
     "All Problems/By Topic/Array.md",
+    "All Problems/By Topic/Backtracking.md",
+    "All Problems/By Topic/Binary Search.md",
+    "All Problems/By Topic/Bit Manipulation.md",
     "All Problems/By Topic/Boyer–Moore String-Search Algorithm.md",
+    "All Problems/By Topic/Bracket Sequences.md",
+    "All Problems/By Topic/Divide and Conquer.md",
+    "All Problems/By Topic/Dynamic Programming.md",
     "All Problems/By Topic/Hash Table.md",
     "All Problems/By Topic/Knuth–Morris–Pratt Algorithm.md",
     "All Problems/By Topic/Math.md",
+    "All Problems/By Topic/Matrix.md",
+    "All Problems/By Topic/Memoization.md",
+    "All Problems/By Topic/Prefix Sum.md",
+    "All Problems/By Topic/Recursion.md",
+    "All Problems/By Topic/Sorting.md",
+    "All Problems/By Topic/Stack.md",
     "All Problems/By Topic/String Matching.md",
     "All Problems/By Topic/String.md",
     "All Problems/By Topic/Trie.md",
     "All Problems/By Topic/Two Pointers.md",
+    "All Problems/By Topic/Union-Find.md",
     "All Problems/By Topic/Z Algorithm.md",
     "All Problems/README.md",
     "Platforms/LeetCode/By Rating/Easy.md",
+    "Platforms/LeetCode/By Rating/Hard.md",
+    "Platforms/LeetCode/By Rating/Medium.md",
     "Platforms/LeetCode/By Topic/Array.md",
+    "Platforms/LeetCode/By Topic/Backtracking.md",
+    "Platforms/LeetCode/By Topic/Binary Search.md",
+    "Platforms/LeetCode/By Topic/Bit Manipulation.md",
     "Platforms/LeetCode/By Topic/Boyer–Moore String-Search Algorithm.md",
+    "Platforms/LeetCode/By Topic/Bracket Sequences.md",
+    "Platforms/LeetCode/By Topic/Divide and Conquer.md",
+    "Platforms/LeetCode/By Topic/Dynamic Programming.md",
     "Platforms/LeetCode/By Topic/Hash Table.md",
     "Platforms/LeetCode/By Topic/Knuth–Morris–Pratt Algorithm.md",
     "Platforms/LeetCode/By Topic/Math.md",
+    "Platforms/LeetCode/By Topic/Matrix.md",
+    "Platforms/LeetCode/By Topic/Memoization.md",
+    "Platforms/LeetCode/By Topic/Prefix Sum.md",
+    "Platforms/LeetCode/By Topic/Recursion.md",
+    "Platforms/LeetCode/By Topic/Sorting.md",
+    "Platforms/LeetCode/By Topic/Stack.md",
     "Platforms/LeetCode/By Topic/String Matching.md",
     "Platforms/LeetCode/By Topic/String.md",
     "Platforms/LeetCode/By Topic/Trie.md",
     "Platforms/LeetCode/By Topic/Two Pointers.md",
+    "Platforms/LeetCode/By Topic/Union-Find.md",
     "Platforms/LeetCode/By Topic/Z Algorithm.md",
     "Platforms/LeetCode/README.md",
     "README.md"
