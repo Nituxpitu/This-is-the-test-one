@@ -1,20 +1,20 @@
 # LeetCode
 
-39 solved
+40 solved
 
 ## By Difficulty
 
 | Difficulty | Solved |
 |---|--:|
 | [Easy](../../Platforms/LeetCode/By%20Rating/Easy.md) | 19 |
-| [Medium](../../Platforms/LeetCode/By%20Rating/Medium.md) | 18 |
+| [Medium](../../Platforms/LeetCode/By%20Rating/Medium.md) | 19 |
 | [Hard](../../Platforms/LeetCode/By%20Rating/Hard.md) | 2 |
 
 ## By Topic
 
 | Topic | Solved |
 |---|--:|
-| [Array](../../Platforms/LeetCode/By%20Topic/Array.md) | 23 |
+| [Array](../../Platforms/LeetCode/By%20Topic/Array.md) | 24 |
 | [Backtracking](../../Platforms/LeetCode/By%20Topic/Backtracking.md) | 1 |
 | [Binary Search](../../Platforms/LeetCode/By%20Topic/Binary%20Search.md) | 14 |
 | [Bit Manipulation](../../Platforms/LeetCode/By%20Topic/Bit%20Manipulation.md) | 3 |
@@ -33,11 +33,11 @@
 | [Pigeonhole Principle](../../Platforms/LeetCode/By%20Topic/Pigeonhole%20Principle.md) | 1 |
 | [Prefix Sum](../../Platforms/LeetCode/By%20Topic/Prefix%20Sum.md) | 1 |
 | [Recursion](../../Platforms/LeetCode/By%20Topic/Recursion.md) | 3 |
-| [Sorting](../../Platforms/LeetCode/By%20Topic/Sorting.md) | 5 |
+| [Sorting](../../Platforms/LeetCode/By%20Topic/Sorting.md) | 6 |
 | [Stack](../../Platforms/LeetCode/By%20Topic/Stack.md) | 2 |
 | [String](../../Platforms/LeetCode/By%20Topic/String.md) | 8 |
 | [String Matching](../../Platforms/LeetCode/By%20Topic/String%20Matching.md) | 1 |
 | [Trie](../../Platforms/LeetCode/By%20Topic/Trie.md) | 1 |
-| [Two Pointers](../../Platforms/LeetCode/By%20Topic/Two%20Pointers.md) | 8 |
+| [Two Pointers](../../Platforms/LeetCode/By%20Topic/Two%20Pointers.md) | 9 |
 | [Union-Find](../../Platforms/LeetCode/By%20Topic/Union-Find.md) | 1 |
 | [Z Algorithm](../../Platforms/LeetCode/By%20Topic/Z%20Algorithm.md) | 1 |

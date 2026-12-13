@@ -810,6 +810,27 @@
       "firstSolved": "2026-04-29",
       "lastSolved": "2026-04-29",
       "lastSolvedAt": "2026-04-29T09:43:24.000Z"
+    },
+    "leetcode:18": {
+      "platform": "leetcode",
+      "id": "18",
+      "name": "4Sum",
+      "url": "https://leetcode.com/problems/4sum/",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Sorting",
+        "Two Pointers"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0018 - 4Sum.py"
+      },
+      "codeHash": {
+        "py": "8812a988"
+      },
+      "firstSolved": "2026-12-13",
+      "lastSolved": "2026-12-13",
+      "lastSolvedAt": "2026-12-13T17:19:22.487Z"
     }
   },
   "generatedFiles": [

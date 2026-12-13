@@ -1,6 +1,6 @@
 # LeetCode — Two Pointers
 
-8 problems
+9 problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|
@@ -9,6 +9,7 @@
 | 3 | [125 - Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | String, Two Pointers | [py](../../../Solutions/LeetCode/0125%20-%20Valid%20Palindrome.py) | 2025-11-13 |
 | 4 | [141 - Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Floyd's Cycle Finding Algorithm, Hash Table, Linked List, Two Pointers | [py](../../../Solutions/LeetCode/0141%20-%20Linked%20List%20Cycle.py) | 2026-03-26 |
 | 5 | [15 - 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Sorting, Two Pointers | [py](../../../Solutions/LeetCode/0015%20-%203Sum.py) | 2025-09-18 |
-| 6 | [19 - Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | [py](../../../Solutions/LeetCode/0019%20-%20Remove%20Nth%20Node%20From%20End%20of%20List.py) | 2026-04-28 |
-| 7 | [167 - Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Array, Binary Search, Two Pointers | [py](../../../Solutions/LeetCode/0167%20-%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted.py) | 2025-11-13 |
-| 8 | [287 - Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | Array, Binary Search, Bit Manipulation, Floyd's Cycle Finding Algorithm, Pigeonhole Principle, Two Pointers | [py](../../../Solutions/LeetCode/0287%20-%20Find%20the%20Duplicate%20Number.py) | 2026-04-28 |
+| 6 | [18 - 4Sum](https://leetcode.com/problems/4sum/) | Medium | Array, Sorting, Two Pointers | [py](../../../Solutions/LeetCode/0018%20-%204Sum.py) | 2026-12-13 |
+| 7 | [19 - Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | [py](../../../Solutions/LeetCode/0019%20-%20Remove%20Nth%20Node%20From%20End%20of%20List.py) | 2026-04-28 |
+| 8 | [167 - Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Array, Binary Search, Two Pointers | [py](../../../Solutions/LeetCode/0167%20-%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted.py) | 2025-11-13 |
+| 9 | [287 - Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | Array, Binary Search, Bit Manipulation, Floyd's Cycle Finding Algorithm, Pigeonhole Principle, Two Pointers | [py](../../../Solutions/LeetCode/0287%20-%20Find%20the%20Duplicate%20Number.py) | 2026-04-28 |

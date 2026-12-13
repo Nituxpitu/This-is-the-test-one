@@ -1,18 +1,18 @@
 # All Problems
 
-39 solved across 1 platform
+40 solved across 1 platform
 
 ## By Platform
 
 | Platform | Solved |
 |---|--:|
-| [LeetCode](../All%20Problems/By%20Platform/LeetCode.md) | 39 |
+| [LeetCode](../All%20Problems/By%20Platform/LeetCode.md) | 40 |
 
 ## By Topic
 
 | Topic | Solved |
 |---|--:|
-| [Array](../All%20Problems/By%20Topic/Array.md) | 23 |
+| [Array](../All%20Problems/By%20Topic/Array.md) | 24 |
 | [Backtracking](../All%20Problems/By%20Topic/Backtracking.md) | 1 |
 | [Binary Search](../All%20Problems/By%20Topic/Binary%20Search.md) | 14 |
 | [Bit Manipulation](../All%20Problems/By%20Topic/Bit%20Manipulation.md) | 3 |
@@ -31,11 +31,11 @@
 | [Pigeonhole Principle](../All%20Problems/By%20Topic/Pigeonhole%20Principle.md) | 1 |
 | [Prefix Sum](../All%20Problems/By%20Topic/Prefix%20Sum.md) | 1 |
 | [Recursion](../All%20Problems/By%20Topic/Recursion.md) | 3 |
-| [Sorting](../All%20Problems/By%20Topic/Sorting.md) | 5 |
+| [Sorting](../All%20Problems/By%20Topic/Sorting.md) | 6 |
 | [Stack](../All%20Problems/By%20Topic/Stack.md) | 2 |
 | [String](../All%20Problems/By%20Topic/String.md) | 8 |
 | [String Matching](../All%20Problems/By%20Topic/String%20Matching.md) | 1 |
 | [Trie](../All%20Problems/By%20Topic/Trie.md) | 1 |
-| [Two Pointers](../All%20Problems/By%20Topic/Two%20Pointers.md) | 8 |
+| [Two Pointers](../All%20Problems/By%20Topic/Two%20Pointers.md) | 9 |
 | [Union-Find](../All%20Problems/By%20Topic/Union-Find.md) | 1 |
 | [Z Algorithm](../All%20Problems/By%20Topic/Z%20Algorithm.md) | 1 |

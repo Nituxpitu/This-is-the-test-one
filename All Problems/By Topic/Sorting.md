@@ -1,6 +1,6 @@
 # All problems — Sorting
 
-5 problems
+6 problems
 
 | # | Problem | Platform | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|---|
@@ -8,4 +8,5 @@
 | 2 | [242 - Valid Anagram](https://leetcode.com/problems/valid-anagram/) | LeetCode | Easy | Hash Table, Sorting, String | [py](../../Solutions/LeetCode/0242%20-%20Valid%20Anagram.py) | 2025-09-23 |
 | 3 | [268 - Missing Number](https://leetcode.com/problems/missing-number/) | LeetCode | Easy | Array, Binary Search, Bit Manipulation, Hash Table, Math, Sorting | [py](../../Solutions/LeetCode/0268%20-%20Missing%20Number.py) | 2025-09-20 |
 | 4 | [15 - 3Sum](https://leetcode.com/problems/3sum/) | LeetCode | Medium | Array, Sorting, Two Pointers | [py](../../Solutions/LeetCode/0015%20-%203Sum.py) | 2025-09-18 |
-| 5 | [49 - Group Anagrams](https://leetcode.com/problems/group-anagrams/) | LeetCode | Medium | Array, Hash Table, Sorting, String | [py](../../Solutions/LeetCode/0049%20-%20Group%20Anagrams.py) | 2026-03-22 |
+| 5 | [18 - 4Sum](https://leetcode.com/problems/4sum/) | LeetCode | Medium | Array, Sorting, Two Pointers | [py](../../Solutions/LeetCode/0018%20-%204Sum.py) | 2026-12-13 |
+| 6 | [49 - Group Anagrams](https://leetcode.com/problems/group-anagrams/) | LeetCode | Medium | Array, Hash Table, Sorting, String | [py](../../Solutions/LeetCode/0049%20-%20Group%20Anagrams.py) | 2026-03-22 |
