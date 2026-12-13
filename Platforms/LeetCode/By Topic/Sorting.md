@@ -1,9 +1,11 @@
 # LeetCode — Sorting
 
-3 problems
+5 problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|
-| 1 | [242 - Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, Sorting, String | [py](../../../Solutions/LeetCode/0242%20-%20Valid%20Anagram.py) | 2025-09-23 |
-| 2 | [268 - Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Binary Search, Bit Manipulation, Hash Table, Math, Sorting | [py](../../../Solutions/LeetCode/0268%20-%20Missing%20Number.py) | 2025-09-20 |
-| 3 | [15 - 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Sorting, Two Pointers | [py](../../../Solutions/LeetCode/0015%20-%203Sum.py) | 2025-09-18 |
+| 1 | [88 - Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Sorting, Two Pointers | [py](../../../Solutions/LeetCode/0088%20-%20Merge%20Sorted%20Array.py) | 2026-03-26 |
+| 2 | [242 - Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table, Sorting, String | [py](../../../Solutions/LeetCode/0242%20-%20Valid%20Anagram.py) | 2025-09-23 |
+| 3 | [268 - Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Binary Search, Bit Manipulation, Hash Table, Math, Sorting | [py](../../../Solutions/LeetCode/0268%20-%20Missing%20Number.py) | 2025-09-20 |
+| 4 | [15 - 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Sorting, Two Pointers | [py](../../../Solutions/LeetCode/0015%20-%203Sum.py) | 2025-09-18 |
+| 5 | [49 - Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Array, Hash Table, Sorting, String | [py](../../../Solutions/LeetCode/0049%20-%20Group%20Anagrams.py) | 2026-03-22 |
