@@ -193,7 +193,10 @@
       },
       "firstSolved": "2025-09-18",
       "lastSolved": "2025-09-18",
-      "lastSolvedAt": "2025-09-18T10:05:52.000Z"
+      "lastSolvedAt": "2025-09-18T10:05:52.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0015 - 3Sum.py.md"
+      }
     },
     "leetcode:268": {
       "platform": "leetcode",
@@ -217,7 +220,10 @@
       },
       "firstSolved": "2025-09-20",
       "lastSolved": "2025-09-20",
-      "lastSolvedAt": "2025-09-20T11:46:01.000Z"
+      "lastSolvedAt": "2025-09-20T11:46:01.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0268 - Missing Number.py.md"
+      }
     },
     "leetcode:74": {
       "platform": "leetcode",
@@ -238,7 +244,10 @@
       },
       "firstSolved": "2025-09-22",
       "lastSolved": "2025-09-22",
-      "lastSolvedAt": "2025-09-22T09:42:38.000Z"
+      "lastSolvedAt": "2025-09-22T09:42:38.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0074 - Search a 2D Matrix.py.md"
+      }
     },
     "leetcode:17": {
       "platform": "leetcode",
@@ -259,7 +268,10 @@
       },
       "firstSolved": "2025-09-22",
       "lastSolved": "2025-09-22",
-      "lastSolvedAt": "2025-09-22T14:07:56.000Z"
+      "lastSolvedAt": "2025-09-22T14:07:56.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0017 - Letter Combinations of a Phone Number.py.md"
+      }
     },
     "leetcode:242": {
       "platform": "leetcode",
@@ -280,7 +292,10 @@
       },
       "firstSolved": "2025-09-23",
       "lastSolved": "2025-09-23",
-      "lastSolvedAt": "2025-09-23T10:24:41.000Z"
+      "lastSolvedAt": "2025-09-23T10:24:41.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0242 - Valid Anagram.py.md"
+      }
     },
     "leetcode:704": {
       "platform": "leetcode",
