@@ -607,7 +607,10 @@
       },
       "firstSolved": "2026-03-20",
       "lastSolved": "2026-03-20",
-      "lastSolvedAt": "2026-03-20T15:49:16.000Z"
+      "lastSolvedAt": "2026-03-20T15:49:16.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0034 - Find First and Last Position of Element in Sorted Array.py.md"
+      }
     },
     "leetcode:162": {
       "platform": "leetcode",
@@ -627,7 +630,10 @@
       },
       "firstSolved": "2026-03-20",
       "lastSolved": "2026-03-20",
-      "lastSolvedAt": "2026-03-20T15:55:26.000Z"
+      "lastSolvedAt": "2026-03-20T15:55:26.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0162 - Find Peak Element.py.md"
+      }
     },
     "leetcode:49": {
       "platform": "leetcode",
@@ -649,7 +655,10 @@
       },
       "firstSolved": "2026-03-22",
       "lastSolved": "2026-03-22",
-      "lastSolvedAt": "2026-03-22T13:00:51.000Z"
+      "lastSolvedAt": "2026-03-22T13:00:51.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0049 - Group Anagrams.py.md"
+      }
     },
     "leetcode:206": {
       "platform": "leetcode",
@@ -669,7 +678,10 @@
       },
       "firstSolved": "2026-03-26",
       "lastSolved": "2026-03-26",
-      "lastSolvedAt": "2026-03-26T07:45:58.000Z"
+      "lastSolvedAt": "2026-03-26T07:45:58.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0206 - Reverse Linked List.py.md"
+      }
     },
     "leetcode:21": {
       "platform": "leetcode",
@@ -689,7 +701,10 @@
       },
       "firstSolved": "2026-03-26",
       "lastSolved": "2026-03-26",
-      "lastSolvedAt": "2026-03-26T08:53:30.000Z"
+      "lastSolvedAt": "2026-03-26T08:53:30.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0021 - Merge Two Sorted Lists.py.md"
+      }
     },
     "leetcode:88": {
       "platform": "leetcode",
