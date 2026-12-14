@@ -94,7 +94,10 @@
       },
       "firstSolved": "2025-06-20",
       "lastSolved": "2025-06-20",
-      "lastSolvedAt": "2025-06-20T05:33:22.000Z"
+      "lastSolvedAt": "2025-06-20T05:33:22.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0001 - Two Sum.py.md"
+      }
     },
     "leetcode:9": {
       "platform": "leetcode",
@@ -113,7 +116,10 @@
       },
       "firstSolved": "2025-09-07",
       "lastSolved": "2025-09-07",
-      "lastSolvedAt": "2025-09-07T10:16:27.000Z"
+      "lastSolvedAt": "2025-09-07T10:16:27.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0009 - Palindrome Number.py.md"
+      }
     },
     "leetcode:1317": {
       "platform": "leetcode",
@@ -132,7 +138,10 @@
       },
       "firstSolved": "2025-09-08",
       "lastSolved": "2025-09-08",
-      "lastSolvedAt": "2025-09-08T12:50:33.000Z"
+      "lastSolvedAt": "2025-09-08T12:50:33.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/1317 - Convert Integer to the Sum of Two No-Zero Integers.py.md"
+      }
     },
     "leetcode:7": {
       "platform": "leetcode",
@@ -151,7 +160,10 @@
       },
       "firstSolved": "2025-09-10",
       "lastSolved": "2025-09-10",
-      "lastSolvedAt": "2025-09-10T14:21:22.000Z"
+      "lastSolvedAt": "2025-09-10T14:21:22.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0007 - Reverse Integer.py.md"
+      }
     },
     "leetcode:4": {
       "platform": "leetcode",
@@ -172,7 +184,10 @@
       },
       "firstSolved": "2025-09-17",
       "lastSolved": "2025-09-17",
-      "lastSolvedAt": "2025-09-17T13:50:44.000Z"
+      "lastSolvedAt": "2025-09-17T13:50:44.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0004 - Median of Two Sorted Arrays.py.md"
+      }
     },
     "leetcode:15": {
       "platform": "leetcode",

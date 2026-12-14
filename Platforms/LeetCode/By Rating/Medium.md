@@ -4,7 +4,7 @@
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|
-| 1 | [7 - Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math | [py](../../../Solutions/LeetCode/0007%20-%20Reverse%20Integer.py) | 2025-09-10 |
+| 1 | [7 - Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math | [py](../../../Solutions/LeetCode/0007%20-%20Reverse%20Integer.py) · [notes](../../../Solutions/LeetCode/0007%20-%20Reverse%20Integer.py.md) | 2025-09-10 |
 | 2 | [15 - 3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Sorting, Two Pointers | [py](../../../Solutions/LeetCode/0015%20-%203Sum.py) · [notes](../../../Solutions/LeetCode/0015%20-%203Sum.py.md) | 2025-09-18 |
 | 3 | [17 - Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Backtracking, Hash Table, String | [py](../../../Solutions/LeetCode/0017%20-%20Letter%20Combinations%20of%20a%20Phone%20Number.py) · [notes](../../../Solutions/LeetCode/0017%20-%20Letter%20Combinations%20of%20a%20Phone%20Number.py.md) | 2025-09-22 |
 | 4 | [18 - 4Sum](https://leetcode.com/problems/4sum/) | Medium | Array, Sorting, Two Pointers | [py](../../../Solutions/LeetCode/0018%20-%204Sum.py) · [notes](../../../Solutions/LeetCode/0018%20-%204Sum.py.md) | 2026-12-13 |

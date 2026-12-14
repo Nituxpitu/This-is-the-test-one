@@ -4,8 +4,8 @@
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|
-| 1 | [1 - Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [py](../../../Solutions/LeetCode/0001%20-%20Two%20Sum.py) | 2025-06-20 |
-| 2 | [9 - Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [py](../../../Solutions/LeetCode/0009%20-%20Palindrome%20Number.py) | 2025-09-07 |
+| 1 | [1 - Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [py](../../../Solutions/LeetCode/0001%20-%20Two%20Sum.py) · [notes](../../../Solutions/LeetCode/0001%20-%20Two%20Sum.py.md) | 2025-06-20 |
+| 2 | [9 - Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [py](../../../Solutions/LeetCode/0009%20-%20Palindrome%20Number.py) · [notes](../../../Solutions/LeetCode/0009%20-%20Palindrome%20Number.py.md) | 2025-09-07 |
 | 3 | [13 - Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [py](../../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py) · [notes](../../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py.md) | 2026-12-11 |
 | 4 | [14 - Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Array, String, Trie | [py](../../../Solutions/LeetCode/0014%20-%20Longest%20Common%20Prefix.py) · [notes](../../../Solutions/LeetCode/0014%20-%20Longest%20Common%20Prefix.py.md) | 2026-12-11 |
 | 5 | [20 - Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Bracket Sequences, Stack, String | [py](../../../Solutions/LeetCode/0020%20-%20Valid%20Parentheses.py) · [notes](../../../Solutions/LeetCode/0020%20-%20Valid%20Parentheses.py.md) | 2025-11-13 |
@@ -22,4 +22,4 @@
 | 16 | [268 - Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Binary Search, Bit Manipulation, Hash Table, Math, Sorting | [py](../../../Solutions/LeetCode/0268%20-%20Missing%20Number.py) · [notes](../../../Solutions/LeetCode/0268%20-%20Missing%20Number.py.md) | 2025-09-20 |
 | 17 | [509 - Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Dynamic Programming, Math, Memoization, Recursion | [py](../../../Solutions/LeetCode/0509%20-%20Fibonacci%20Number.py) · [notes](../../../Solutions/LeetCode/0509%20-%20Fibonacci%20Number.py.md) | 2025-11-28 |
 | 18 | [704 - Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array, Binary Search | [py](../../../Solutions/LeetCode/0704%20-%20Binary%20Search.py) · [notes](../../../Solutions/LeetCode/0704%20-%20Binary%20Search.py.md) | 2025-09-23 |
-| 19 | [1317 - Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy | Math | [py](../../../Solutions/LeetCode/1317%20-%20Convert%20Integer%20to%20the%20Sum%20of%20Two%20No-Zero%20Integers.py) | 2025-09-08 |
+| 19 | [1317 - Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy | Math | [py](../../../Solutions/LeetCode/1317%20-%20Convert%20Integer%20to%20the%20Sum%20of%20Two%20No-Zero%20Integers.py) · [notes](../../../Solutions/LeetCode/1317%20-%20Convert%20Integer%20to%20the%20Sum%20of%20Two%20No-Zero%20Integers.py.md) | 2025-09-08 |
