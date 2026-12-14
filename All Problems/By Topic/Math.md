@@ -5,7 +5,7 @@
 | # | Problem | Platform | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|---|
 | 1 | [9 - Palindrome Number](https://leetcode.com/problems/palindrome-number/) | LeetCode | Easy | Math | [py](../../Solutions/LeetCode/0009%20-%20Palindrome%20Number.py) | 2025-09-07 |
-| 2 | [13 - Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | LeetCode | Easy | Hash Table, Math, String | [py](../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py) · [notes](../../Notes/LeetCode/0013%20-%20Roman%20to%20Integer.md) | 2026-12-11 |
+| 2 | [13 - Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | LeetCode | Easy | Hash Table, Math, String | [py](../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py) · [notes](../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py.md) | 2026-12-11 |
 | 3 | [66 - Plus One](https://leetcode.com/problems/plus-one/) | LeetCode | Easy | Array, Math | [py](../../Solutions/LeetCode/0066%20-%20Plus%20One.py) | 2025-11-10 |
 | 4 | [268 - Missing Number](https://leetcode.com/problems/missing-number/) | LeetCode | Easy | Array, Binary Search, Bit Manipulation, Hash Table, Math, Sorting | [py](../../Solutions/LeetCode/0268%20-%20Missing%20Number.py) | 2025-09-20 |
 | 5 | [509 - Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | LeetCode | Easy | Dynamic Programming, Math, Memoization, Recursion | [py](../../Solutions/LeetCode/0509%20-%20Fibonacci%20Number.py) | 2025-11-28 |

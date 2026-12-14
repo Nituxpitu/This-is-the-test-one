@@ -23,7 +23,10 @@
       },
       "firstSolved": "2026-12-11",
       "lastSolved": "2026-12-11",
-      "lastSolvedAt": "2026-12-11T16:13:29.762Z"
+      "lastSolvedAt": "2026-12-11T16:13:29.762Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0028 - Find the Index of the First Occurrence in a String.py.md"
+      }
     },
     "leetcode:13": {
       "platform": "leetcode",
@@ -39,7 +42,9 @@
       "solutions": {
         "py": "Solutions/LeetCode/0013 - Roman to Integer.py"
       },
-      "notes": "Notes/LeetCode/0013 - Roman to Integer.md",
+      "notes": {
+        "py": "Solutions/LeetCode/0013 - Roman to Integer.py.md"
+      },
       "codeHash": {
         "py": "318f6925"
       },
@@ -61,7 +66,9 @@
       "solutions": {
         "py": "Solutions/LeetCode/0014 - Longest Common Prefix.py"
       },
-      "notes": "Notes/LeetCode/0014 - Longest Common Prefix.md",
+      "notes": {
+        "py": "Solutions/LeetCode/0014 - Longest Common Prefix.py.md"
+      },
       "codeHash": {
         "py": "7df24155"
       },
@@ -809,7 +816,10 @@
       },
       "firstSolved": "2026-04-29",
       "lastSolved": "2026-04-29",
-      "lastSolvedAt": "2026-04-29T09:43:24.000Z"
+      "lastSolvedAt": "2026-04-29T09:43:24.000Z",
+      "notes": {
+        "sql": "Solutions/LeetCode/0175 - Combine Two Tables.sql.md"
+      }
     },
     "leetcode:18": {
       "platform": "leetcode",
@@ -830,7 +840,10 @@
       },
       "firstSolved": "2026-12-13",
       "lastSolved": "2026-12-13",
-      "lastSolvedAt": "2026-12-13T17:19:22.487Z"
+      "lastSolvedAt": "2026-12-13T17:19:22.487Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0018 - 4Sum.py.md"
+      }
     }
   },
   "generatedFiles": [

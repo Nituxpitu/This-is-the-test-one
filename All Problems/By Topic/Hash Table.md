@@ -5,7 +5,7 @@
 | # | Problem | Platform | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|---|
 | 1 | [1 - Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | Easy | Array, Hash Table | [py](../../Solutions/LeetCode/0001%20-%20Two%20Sum.py) | 2025-06-20 |
-| 2 | [13 - Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | LeetCode | Easy | Hash Table, Math, String | [py](../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py) · [notes](../../Notes/LeetCode/0013%20-%20Roman%20to%20Integer.md) | 2026-12-11 |
+| 2 | [13 - Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | LeetCode | Easy | Hash Table, Math, String | [py](../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py) · [notes](../../Solutions/LeetCode/0013%20-%20Roman%20to%20Integer.py.md) | 2026-12-11 |
 | 3 | [141 - Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | LeetCode | Easy | Floyd's Cycle Finding Algorithm, Hash Table, Linked List, Two Pointers | [py](../../Solutions/LeetCode/0141%20-%20Linked%20List%20Cycle.py) | 2026-03-26 |
 | 4 | [242 - Valid Anagram](https://leetcode.com/problems/valid-anagram/) | LeetCode | Easy | Hash Table, Sorting, String | [py](../../Solutions/LeetCode/0242%20-%20Valid%20Anagram.py) | 2025-09-23 |
 | 5 | [268 - Missing Number](https://leetcode.com/problems/missing-number/) | LeetCode | Easy | Array, Binary Search, Bit Manipulation, Hash Table, Math, Sorting | [py](../../Solutions/LeetCode/0268%20-%20Missing%20Number.py) | 2025-09-20 |
