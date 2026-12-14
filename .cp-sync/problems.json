@@ -710,7 +710,10 @@
       },
       "firstSolved": "2026-03-26",
       "lastSolved": "2026-03-26",
-      "lastSolvedAt": "2026-03-26T09:23:59.000Z"
+      "lastSolvedAt": "2026-03-26T09:23:59.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0088 - Merge Sorted Array.py.md"
+      }
     },
     "leetcode:141": {
       "platform": "leetcode",
@@ -732,7 +735,10 @@
       },
       "firstSolved": "2026-03-26",
       "lastSolved": "2026-03-26",
-      "lastSolvedAt": "2026-03-26T12:51:06.000Z"
+      "lastSolvedAt": "2026-03-26T12:51:06.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0141 - Linked List Cycle.py.md"
+      }
     },
     "leetcode:19": {
       "platform": "leetcode",
@@ -752,7 +758,10 @@
       },
       "firstSolved": "2026-04-28",
       "lastSolved": "2026-04-28",
-      "lastSolvedAt": "2026-04-28T08:57:09.000Z"
+      "lastSolvedAt": "2026-04-28T08:57:09.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0019 - Remove Nth Node From End of List.py.md"
+      }
     },
     "leetcode:287": {
       "platform": "leetcode",
@@ -776,7 +785,10 @@
       },
       "firstSolved": "2026-04-28",
       "lastSolved": "2026-04-28",
-      "lastSolvedAt": "2026-04-28T09:08:58.000Z"
+      "lastSolvedAt": "2026-04-28T09:08:58.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0287 - Find the Duplicate Number.py.md"
+      }
     },
     "leetcode:150": {
       "platform": "leetcode",
@@ -797,7 +809,10 @@
       },
       "firstSolved": "2026-04-29",
       "lastSolved": "2026-04-29",
-      "lastSolvedAt": "2026-04-29T08:38:37.000Z"
+      "lastSolvedAt": "2026-04-29T08:38:37.000Z",
+      "notes": {
+        "py": "Solutions/LeetCode/0150 - Evaluate Reverse Polish Notation.py.md"
+      }
     },
     "leetcode:175": {
       "platform": "leetcode",
