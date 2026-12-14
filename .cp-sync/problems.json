@@ -949,6 +949,29 @@
       "notes": {
         "py": "Solutions/LeetCode/0018 - 4Sum.py.md"
       }
+    },
+    "leetcode:27": {
+      "platform": "leetcode",
+      "id": "27",
+      "name": "Remove Element",
+      "url": "https://leetcode.com/problems/remove-element/",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0027 - Remove Element.py"
+      },
+      "notes": {
+        "py": "Solutions/LeetCode/0027 - Remove Element.py.md"
+      },
+      "codeHash": {
+        "py": "0ab0eb88"
+      },
+      "firstSolved": "2026-12-14",
+      "lastSolved": "2026-12-14",
+      "lastSolvedAt": "2026-12-14T07:05:00.008Z"
     }
   },
   "generatedFiles": [

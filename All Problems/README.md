@@ -1,18 +1,18 @@
 # All Problems
 
-40 solved across 1 platform
+41 solved across 1 platform
 
 ## By Platform
 
 | Platform | Solved |
 |---|--:|
-| [LeetCode](../All%20Problems/By%20Platform/LeetCode.md) | 40 |
+| [LeetCode](../All%20Problems/By%20Platform/LeetCode.md) | 41 |
 
 ## By Topic
 
 | Topic | Solved |
 |---|--:|
-| [Array](../All%20Problems/By%20Topic/Array.md) | 24 |
+| [Array](../All%20Problems/By%20Topic/Array.md) | 25 |
 | [Backtracking](../All%20Problems/By%20Topic/Backtracking.md) | 1 |
 | [Binary Search](../All%20Problems/By%20Topic/Binary%20Search.md) | 14 |
 | [Bit Manipulation](../All%20Problems/By%20Topic/Bit%20Manipulation.md) | 3 |
@@ -36,6 +36,6 @@
 | [String](../All%20Problems/By%20Topic/String.md) | 8 |
 | [String Matching](../All%20Problems/By%20Topic/String%20Matching.md) | 1 |
 | [Trie](../All%20Problems/By%20Topic/Trie.md) | 1 |
-| [Two Pointers](../All%20Problems/By%20Topic/Two%20Pointers.md) | 9 |
+| [Two Pointers](../All%20Problems/By%20Topic/Two%20Pointers.md) | 10 |
 | [Union-Find](../All%20Problems/By%20Topic/Union-Find.md) | 1 |
 | [Z Algorithm](../All%20Problems/By%20Topic/Z%20Algorithm.md) | 1 |
