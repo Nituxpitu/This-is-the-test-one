@@ -1,12 +1,12 @@
 # LeetCode
 
-41 solved
+42 solved
 
 ## By Difficulty
 
 | Difficulty | Solved |
 |---|--:|
-| [Easy](../../Platforms/LeetCode/By%20Rating/Easy.md) | 20 |
+| [Easy](../../Platforms/LeetCode/By%20Rating/Easy.md) | 21 |
 | [Medium](../../Platforms/LeetCode/By%20Rating/Medium.md) | 19 |
 | [Hard](../../Platforms/LeetCode/By%20Rating/Hard.md) | 2 |
 
@@ -14,7 +14,7 @@
 
 | Topic | Solved |
 |---|--:|
-| [Array](../../Platforms/LeetCode/By%20Topic/Array.md) | 25 |
+| [Array](../../Platforms/LeetCode/By%20Topic/Array.md) | 26 |
 | [Backtracking](../../Platforms/LeetCode/By%20Topic/Backtracking.md) | 1 |
 | [Binary Search](../../Platforms/LeetCode/By%20Topic/Binary%20Search.md) | 14 |
 | [Bit Manipulation](../../Platforms/LeetCode/By%20Topic/Bit%20Manipulation.md) | 3 |
@@ -24,6 +24,7 @@
 | [Divide and Conquer](../../Platforms/LeetCode/By%20Topic/Divide%20and%20Conquer.md) | 2 |
 | [Dynamic Programming](../../Platforms/LeetCode/By%20Topic/Dynamic%20Programming.md) | 1 |
 | [Floyd's Cycle Finding Algorithm](../../Platforms/LeetCode/By%20Topic/Floyd's%20Cycle%20Finding%20Algorithm.md) | 2 |
+| [Greedy](../../Platforms/LeetCode/By%20Topic/Greedy.md) | 1 |
 | [Hash Table](../../Platforms/LeetCode/By%20Topic/Hash%20Table.md) | 8 |
 | [Knuth–Morris–Pratt Algorithm](../../Platforms/LeetCode/By%20Topic/Knuth%E2%80%93Morris%E2%80%93Pratt%20Algorithm.md) | 1 |
 | [Linked List](../../Platforms/LeetCode/By%20Topic/Linked%20List.md) | 4 |
@@ -33,7 +34,7 @@
 | [Pigeonhole Principle](../../Platforms/LeetCode/By%20Topic/Pigeonhole%20Principle.md) | 1 |
 | [Prefix Sum](../../Platforms/LeetCode/By%20Topic/Prefix%20Sum.md) | 1 |
 | [Recursion](../../Platforms/LeetCode/By%20Topic/Recursion.md) | 3 |
-| [Sorting](../../Platforms/LeetCode/By%20Topic/Sorting.md) | 6 |
+| [Sorting](../../Platforms/LeetCode/By%20Topic/Sorting.md) | 7 |
 | [Stack](../../Platforms/LeetCode/By%20Topic/Stack.md) | 2 |
 | [String](../../Platforms/LeetCode/By%20Topic/String.md) | 8 |
 | [String Matching](../../Platforms/LeetCode/By%20Topic/String%20Matching.md) | 1 |

@@ -1,6 +1,6 @@
 # LeetCode — Difficulty: Easy
 
-20 problems
+21 problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|
@@ -24,3 +24,4 @@
 | 18 | [509 - Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Dynamic Programming, Math, Memoization, Recursion | [py](../../../Solutions/LeetCode/0509%20-%20Fibonacci%20Number.py) · [notes](../../../Solutions/LeetCode/0509%20-%20Fibonacci%20Number.py.md) | 2025-11-28 |
 | 19 | [704 - Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array, Binary Search | [py](../../../Solutions/LeetCode/0704%20-%20Binary%20Search.py) · [notes](../../../Solutions/LeetCode/0704%20-%20Binary%20Search.py.md) | 2025-09-23 |
 | 20 | [1317 - Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy | Math | [py](../../../Solutions/LeetCode/1317%20-%20Convert%20Integer%20to%20the%20Sum%20of%20Two%20No-Zero%20Integers.py) · [notes](../../../Solutions/LeetCode/1317%20-%20Convert%20Integer%20to%20the%20Sum%20of%20Two%20No-Zero%20Integers.py.md) | 2025-09-08 |
+| 21 | [3074 - Apple Redistribution into Boxes](https://leetcode.com/problems/apple-redistribution-into-boxes/) | Easy | Array, Greedy, Sorting | [py](../../../Solutions/LeetCode/3074%20-%20Apple%20Redistribution%20into%20Boxes.py) | 2026-12-26 |
