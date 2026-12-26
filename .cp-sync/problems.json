@@ -972,9 +972,34 @@
       "firstSolved": "2026-12-14",
       "lastSolved": "2026-12-14",
       "lastSolvedAt": "2026-12-14T07:05:00.008Z"
+    },
+    "codeforces:2295B": {
+      "platform": "codeforces",
+      "id": "2295B",
+      "name": "Banana Boxes",
+      "url": "https://codeforces.com/problemset/problem/2295/B",
+      "difficulty": null,
+      "topics": [
+        "Implementation",
+        "Math",
+        "Sorting"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/2295B - Banana Boxes.cpp"
+      },
+      "notes": {
+        "cpp": "Solutions/Codeforces/2295B - Banana Boxes.cpp.md"
+      },
+      "codeHash": {
+        "cpp": "fa18e98f"
+      },
+      "firstSolved": "2026-12-26",
+      "lastSolved": "2026-12-26",
+      "lastSolvedAt": "2026-12-26T07:35:42.527Z"
     }
   },
   "generatedFiles": [
+    "All Problems/By Platform/Codeforces.md",
     "All Problems/By Platform/LeetCode.md",
     "All Problems/By Topic/Array.md",
     "All Problems/By Topic/Backtracking.md",
@@ -987,6 +1012,7 @@
     "All Problems/By Topic/Dynamic Programming.md",
     "All Problems/By Topic/Floyd's Cycle Finding Algorithm.md",
     "All Problems/By Topic/Hash Table.md",
+    "All Problems/By Topic/Implementation.md",
     "All Problems/By Topic/Knuth–Morris–Pratt Algorithm.md",
     "All Problems/By Topic/Linked List.md",
     "All Problems/By Topic/Math.md",
@@ -1004,6 +1030,11 @@
     "All Problems/By Topic/Union-Find.md",
     "All Problems/By Topic/Z Algorithm.md",
     "All Problems/README.md",
+    "Platforms/Codeforces/By Rating/Unrated.md",
+    "Platforms/Codeforces/By Topic/Implementation.md",
+    "Platforms/Codeforces/By Topic/Math.md",
+    "Platforms/Codeforces/By Topic/Sorting.md",
+    "Platforms/Codeforces/README.md",
     "Platforms/LeetCode/By Rating/Easy.md",
     "Platforms/LeetCode/By Rating/Hard.md",
     "Platforms/LeetCode/By Rating/Medium.md",

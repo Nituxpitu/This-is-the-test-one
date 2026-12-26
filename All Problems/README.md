@@ -1,11 +1,12 @@
 # All Problems
 
-41 solved across 1 platform
+42 solved across 2 platforms
 
 ## By Platform
 
 | Platform | Solved |
 |---|--:|
+| [Codeforces](../All%20Problems/By%20Platform/Codeforces.md) | 1 |
 | [LeetCode](../All%20Problems/By%20Platform/LeetCode.md) | 41 |
 
 ## By Topic
@@ -23,15 +24,16 @@
 | [Dynamic Programming](../All%20Problems/By%20Topic/Dynamic%20Programming.md) | 1 |
 | [Floyd's Cycle Finding Algorithm](../All%20Problems/By%20Topic/Floyd's%20Cycle%20Finding%20Algorithm.md) | 2 |
 | [Hash Table](../All%20Problems/By%20Topic/Hash%20Table.md) | 8 |
+| [Implementation](../All%20Problems/By%20Topic/Implementation.md) | 1 |
 | [Knuth–Morris–Pratt Algorithm](../All%20Problems/By%20Topic/Knuth%E2%80%93Morris%E2%80%93Pratt%20Algorithm.md) | 1 |
 | [Linked List](../All%20Problems/By%20Topic/Linked%20List.md) | 4 |
-| [Math](../All%20Problems/By%20Topic/Math.md) | 9 |
+| [Math](../All%20Problems/By%20Topic/Math.md) | 10 |
 | [Matrix](../All%20Problems/By%20Topic/Matrix.md) | 2 |
 | [Memoization](../All%20Problems/By%20Topic/Memoization.md) | 1 |
 | [Pigeonhole Principle](../All%20Problems/By%20Topic/Pigeonhole%20Principle.md) | 1 |
 | [Prefix Sum](../All%20Problems/By%20Topic/Prefix%20Sum.md) | 1 |
 | [Recursion](../All%20Problems/By%20Topic/Recursion.md) | 3 |
-| [Sorting](../All%20Problems/By%20Topic/Sorting.md) | 6 |
+| [Sorting](../All%20Problems/By%20Topic/Sorting.md) | 7 |
 | [Stack](../All%20Problems/By%20Topic/Stack.md) | 2 |
 | [String](../All%20Problems/By%20Topic/String.md) | 8 |
 | [String Matching](../All%20Problems/By%20Topic/String%20Matching.md) | 1 |
