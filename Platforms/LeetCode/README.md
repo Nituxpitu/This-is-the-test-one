@@ -1,13 +1,13 @@
 # LeetCode
 
-42 solved
+43 solved
 
 ## By Difficulty
 
 | Difficulty | Solved |
 |---|--:|
 | [Easy](../../Platforms/LeetCode/By%20Rating/Easy.md) | 21 |
-| [Medium](../../Platforms/LeetCode/By%20Rating/Medium.md) | 19 |
+| [Medium](../../Platforms/LeetCode/By%20Rating/Medium.md) | 20 |
 | [Hard](../../Platforms/LeetCode/By%20Rating/Hard.md) | 2 |
 
 ## By Topic
@@ -21,6 +21,7 @@
 | [Boyer–Moore String-Search Algorithm](../../Platforms/LeetCode/By%20Topic/Boyer%E2%80%93Moore%20String-Search%20Algorithm.md) | 1 |
 | [Bracket Sequences](../../Platforms/LeetCode/By%20Topic/Bracket%20Sequences.md) | 1 |
 | [Database](../../Platforms/LeetCode/By%20Topic/Database.md) | 1 |
+| [Design](../../Platforms/LeetCode/By%20Topic/Design.md) | 1 |
 | [Divide and Conquer](../../Platforms/LeetCode/By%20Topic/Divide%20and%20Conquer.md) | 2 |
 | [Dynamic Programming](../../Platforms/LeetCode/By%20Topic/Dynamic%20Programming.md) | 1 |
 | [Floyd's Cycle Finding Algorithm](../../Platforms/LeetCode/By%20Topic/Floyd's%20Cycle%20Finding%20Algorithm.md) | 2 |
@@ -35,7 +36,7 @@
 | [Prefix Sum](../../Platforms/LeetCode/By%20Topic/Prefix%20Sum.md) | 1 |
 | [Recursion](../../Platforms/LeetCode/By%20Topic/Recursion.md) | 3 |
 | [Sorting](../../Platforms/LeetCode/By%20Topic/Sorting.md) | 7 |
-| [Stack](../../Platforms/LeetCode/By%20Topic/Stack.md) | 2 |
+| [Stack](../../Platforms/LeetCode/By%20Topic/Stack.md) | 3 |
 | [String](../../Platforms/LeetCode/By%20Topic/String.md) | 8 |
 | [String Matching](../../Platforms/LeetCode/By%20Topic/String%20Matching.md) | 1 |
 | [Trie](../../Platforms/LeetCode/By%20Topic/Trie.md) | 1 |

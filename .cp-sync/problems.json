@@ -1017,6 +1017,26 @@
       "firstSolved": "2026-12-26",
       "lastSolved": "2026-12-26",
       "lastSolvedAt": "2026-12-26T08:39:08.154Z"
+    },
+    "leetcode:155": {
+      "platform": "leetcode",
+      "id": "155",
+      "name": "Min Stack",
+      "url": "https://leetcode.com/problems/min-stack/",
+      "difficulty": "Medium",
+      "topics": [
+        "Design",
+        "Stack"
+      ],
+      "solutions": {
+        "py": "Solutions/LeetCode/0155 - Min Stack.py"
+      },
+      "codeHash": {
+        "py": "4f5bbd60"
+      },
+      "firstSolved": "2026-12-30",
+      "lastSolved": "2026-12-30",
+      "lastSolvedAt": "2026-12-30T16:33:45.489Z"
     }
   },
   "generatedFiles": [
@@ -1029,6 +1049,7 @@
     "All Problems/By Topic/Boyer–Moore String-Search Algorithm.md",
     "All Problems/By Topic/Bracket Sequences.md",
     "All Problems/By Topic/Database.md",
+    "All Problems/By Topic/Design.md",
     "All Problems/By Topic/Divide and Conquer.md",
     "All Problems/By Topic/Dynamic Programming.md",
     "All Problems/By Topic/Floyd's Cycle Finding Algorithm.md",
@@ -1067,6 +1088,7 @@
     "Platforms/LeetCode/By Topic/Boyer–Moore String-Search Algorithm.md",
     "Platforms/LeetCode/By Topic/Bracket Sequences.md",
     "Platforms/LeetCode/By Topic/Database.md",
+    "Platforms/LeetCode/By Topic/Design.md",
     "Platforms/LeetCode/By Topic/Divide and Conquer.md",
     "Platforms/LeetCode/By Topic/Dynamic Programming.md",
     "Platforms/LeetCode/By Topic/Floyd's Cycle Finding Algorithm.md",

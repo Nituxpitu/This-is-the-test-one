@@ -1,13 +1,13 @@
 # All Problems
 
-43 solved across 2 platforms
+44 solved across 2 platforms
 
 ## By Platform
 
 | Platform | Solved |
 |---|--:|
 | [Codeforces](../All%20Problems/By%20Platform/Codeforces.md) | 1 |
-| [LeetCode](../All%20Problems/By%20Platform/LeetCode.md) | 42 |
+| [LeetCode](../All%20Problems/By%20Platform/LeetCode.md) | 43 |
 
 ## By Topic
 
@@ -20,6 +20,7 @@
 | [Boyer–Moore String-Search Algorithm](../All%20Problems/By%20Topic/Boyer%E2%80%93Moore%20String-Search%20Algorithm.md) | 1 |
 | [Bracket Sequences](../All%20Problems/By%20Topic/Bracket%20Sequences.md) | 1 |
 | [Database](../All%20Problems/By%20Topic/Database.md) | 1 |
+| [Design](../All%20Problems/By%20Topic/Design.md) | 1 |
 | [Divide and Conquer](../All%20Problems/By%20Topic/Divide%20and%20Conquer.md) | 2 |
 | [Dynamic Programming](../All%20Problems/By%20Topic/Dynamic%20Programming.md) | 1 |
 | [Floyd's Cycle Finding Algorithm](../All%20Problems/By%20Topic/Floyd's%20Cycle%20Finding%20Algorithm.md) | 2 |
@@ -35,7 +36,7 @@
 | [Prefix Sum](../All%20Problems/By%20Topic/Prefix%20Sum.md) | 1 |
 | [Recursion](../All%20Problems/By%20Topic/Recursion.md) | 3 |
 | [Sorting](../All%20Problems/By%20Topic/Sorting.md) | 8 |
-| [Stack](../All%20Problems/By%20Topic/Stack.md) | 2 |
+| [Stack](../All%20Problems/By%20Topic/Stack.md) | 3 |
 | [String](../All%20Problems/By%20Topic/String.md) | 8 |
 | [String Matching](../All%20Problems/By%20Topic/String%20Matching.md) | 1 |
 | [Trie](../All%20Problems/By%20Topic/Trie.md) | 1 |
